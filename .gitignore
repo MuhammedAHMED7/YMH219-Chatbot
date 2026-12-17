@@ -1,5 +1,8 @@
 **/bin/
 **/obj/
+/publish/
+/artifacts/
+/TestResults/
 .vs/
 .vscode/
 *.user
