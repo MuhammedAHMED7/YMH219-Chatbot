@@ -773,8 +773,6 @@ public sealed class MainForm : Form
         _connectionLabel.BackColor = Color.FromArgb(246, 248, 250);
     }
 
-    private void CreateMessageBoxPrompt(string prompt) => _composer.Text = prompt;
-
     private static Button CreateSidebarButton(string text, bool filled)
     {
         var button = new Button
