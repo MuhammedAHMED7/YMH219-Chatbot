@@ -6,6 +6,9 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>Assets\kivilcim-chat.ico</ApplicationIcon>
+    <AssemblyName>YMH219.Chatbot</AssemblyName>
+    <RootNamespace>YMH219.Chatbot</RootNamespace>
   </PropertyGroup>
 
 </Project>
